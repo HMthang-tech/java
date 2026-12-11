@@ -1,0 +1,7 @@
+com\mycompany\payment\momopay.class
+com\mycompany\payment\main.class
+com\mycompany\payment\momofactory.class
+com\mycompany\payment\visaFactory.class
+com\mycompany\payment\visapay.class
+com\mycompany\payment\chosepay.class
+com\mycompany\payment\Payment.class

@@ -1,0 +1,6 @@
+com\mycompany\ocp_solid\OCP_SOLID.class
+com\mycompany\ocp_solid\_areaCalculator.class
+com\mycompany\ocp_solid\rectangle.class
+com\mycompany\ocp_solid\hv.class
+com\mycompany\ocp_solid\_getCalculatorArea.class
+com\mycompany\ocp_solid\circle.class
